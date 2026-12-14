@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0485-max-consecutive-ones) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Simulation
 |  |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0414-third-maximum-number) |
 | [0881-boats-to-save-people](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0881-boats-to-save-people) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -50,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -79,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -111,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0881-boats-to-save-people) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->

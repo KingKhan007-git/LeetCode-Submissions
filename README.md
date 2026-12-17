@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0876-middle-of-the-linked-list) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
 ## String
 |  |
 | ------- |
@@ -105,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
 ## Greedy
 |  |
 | ------- |
@@ -126,4 +130,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/KingKhan007-git/LeetCode-Submissions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

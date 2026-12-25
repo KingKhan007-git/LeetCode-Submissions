@@ -1,32 +1,25 @@
 class Solution {
     public int findDuplicate(int[] nums) {
 
-        int i = 0;
+        //As we should'nt modify the array we use Floyds Cycle Algorithm
 
-        int result = 0;
+        int slow = 0;
+        int fast = 0;
 
-        while(i < nums.length){
+        do{
+            slow = nums[slow]; // one step
+            fast = nums[nums[fast]]; // two step movement
+        }while(slow != fast);
 
-            int correctIndex = nums[i] - 1;
 
-            if(nums[i] <= nums.length && nums[i] != nums[correctIndex]){
+        slow = 0; 
 
-                int temp = nums[i];
-                nums[i] = nums[correctIndex];
-                nums[correctIndex] = temp;
-            }
-            else{
-                i++;
-            }
+        while(slow != fast){
+            slow = nums[slow];
+            fast = nums[fast];
         }
 
-        for(int j = 0; j < nums.length; j++){
-            if(nums[j] != j+1){
-                result = nums[j];
-            }
-        }
-
-        return result;
+        return slow;
         
     }
 }
